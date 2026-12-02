@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "hiro-gakumas-hero",
+	"name": "初星助手",
+	"author": "matto49",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "game",
+	"url": "https://github.com/matto49/hiro-gakumas-hero",
+	"repo": "matto49/hiro-gakumas-hero",
+	"summary": {
+		"en": "Desktop app for a bot that lets an LLM play Gakuen Idolmaster, with no command line needed.",
+		"zh-CN": "让大模型自动玩《学园偶像大师》的工具的桌面版，不用敲命令。",
+		"zh-TW": "讓大型語言模型自動玩《學園偶像大師》的工具的桌面版，不必打指令。",
+		"ja": "LLM に『学園アイドルマスター』を遊ばせるツールのデスクトップ版。コマンド操作は不要。",
+		"ko": "LLM이 '학원 아이돌마스터'를 플레이하게 하는 도구의 데스크톱 앱. 명령어 없이 쓸 수 있습니다."
+	},
+	"description": {
+		"en": "The desktop app of hiro-gakumas-hero, a Python project that lets an LLM play Gakuen Idolmaster on its own, from reading the screen to tapping. MyGo's native UI builds only this app, for those who prefer not to use the command line: on first launch it downloads the repository and sets up the Python environment. The game runs on a PlayCover fork on macOS, or MuMu or DMM on Windows.",
+		"zh-CN": "hiro-gakumas-hero 的桌面程序。这个 Python 项目让大模型自己玩《学园偶像大师》，从识别画面到决策、点击全部自动完成。只有这个桌面程序用 MyGo 原生 UI 构建，供不想敲命令的人使用：第一次打开时会下载仓库并装好 Python 环境。游戏可在 macOS 的 PlayCover 分支、Windows 的 MuMu 模拟器或 DMM 版上运行。",
+		"zh-TW": "hiro-gakumas-hero 的桌面程式。這個 Python 專案讓大型語言模型自己玩《學園偶像大師》，從辨識畫面到決策、點擊全部自動完成。只有這個桌面程式以 MyGo 原生 UI 建置，給不想打指令的人使用：第一次開啟時會下載儲存庫並裝好 Python 環境。遊戲可在 macOS 的 PlayCover 分支、Windows 的 MuMu 模擬器或 DMM 版上執行。",
+		"ja": "hiro-gakumas-hero のデスクトップアプリ。この Python プロジェクトは LLM に『学園アイドルマスター』を自分で遊ばせ、画面の認識から判断、タップまでを自動で行います。MyGo のネイティブ UI で作られているのはこのアプリだけで、コマンドを打ちたくない人向けに、初回起動時にリポジトリをダウンロードして Python 環境を整えます。ゲームは macOS の PlayCover フォーク版、Windows の MuMu エミュレーターまたは DMM 版で動かせます。",
+		"ko": "hiro-gakumas-hero의 데스크톱 앱입니다. 이 Python 프로젝트는 LLM이 '학원 아이돌마스터'를 스스로 플레이하게 하며, 화면 인식부터 판단, 터치까지 자동으로 처리합니다. MyGo의 네이티브 UI로 만든 것은 이 앱뿐이며, 명령어를 쓰기 싫은 사람을 위해 처음 실행할 때 저장소를 내려받고 Python 환경을 설치합니다. 게임은 macOS의 PlayCover 포크, Windows의 MuMu 에뮬레이터나 DMM 버전에서 돌릴 수 있습니다."
+	},
+	"icon": {
+		"file": "hiro-gakumas-hero.webp"
+	},
+	"screenshot": "hiro-gakumas-hero.webp",
+	"added": "2026-12-02T02:40:58Z"
+}

@@ -5,17 +5,28 @@
 	"author": "bdprk",
 	"kind": "native",
 	"platforms": [
-		"win",
-		"linux",
-		"mac"
+		"win"
 	],
+	"group": "chat",
 	"url": "https://github.com/bdprk",
 	"repo": "bdprk/ae-mail",
 	"summary": {
-		"en": "纯mygo方案邮箱客户端"
+		"en": "A local-first native Windows mail client that keeps mail on your device and talks IMAP and SMTP.",
+		"zh-CN": "本地优先的原生 Windows 邮件客户端，直连 IMAP 与 SMTP，邮件留本机。",
+		"zh-TW": "本地優先的原生 Windows 郵件用戶端，直連 IMAP 與 SMTP，郵件存於本機。",
+		"ja": "メールを端末に置く、ネイティブな Windows 用メールクライアント。IMAP と SMTP に直接接続。",
+		"ko": "메일을 기기에 두는 네이티브 Windows 메일 클라이언트. IMAP·SMTP로 직접 연결합니다."
 	},
 	"description": {
-		"en": "纯mygo方案邮箱客户端"
+		"en": "A local-first mail client for Windows, drawn with MyGo's native UI with no WebView2 or bundled browser. It finds server settings from just an address and password, talks IMAP and SMTP directly to providers such as Gmail, QQ Mail and 163, and caches mail in SQLite for offline reading and search. HTML mail shows as plain text, and received attachments cannot be opened yet.",
+		"zh-CN": "本地优先的 Windows 邮件客户端，由 MyGo 原生 UI 绘制，不需要 WebView2，也不内嵌浏览器。只需输入邮箱地址和密码即可自动发现服务器设置，直接通过 IMAP 与 SMTP 连接 Gmail、QQ 邮箱、163 等服务商，并用 SQLite 缓存邮件，支持离线阅读和搜索。HTML 邮件以纯文本显示，收到的附件暂时无法打开。",
+		"zh-TW": "本地優先的 Windows 郵件用戶端，由 MyGo 原生 UI 繪製，不需要 WebView2，也不內嵌瀏覽器。只要輸入信箱地址與密碼，就會自動找出伺服器設定，直接以 IMAP 與 SMTP 連線 Gmail、QQ 信箱、163 等服務商，並用 SQLite 快取郵件，可離線閱讀與搜尋。HTML 郵件以純文字顯示，收到的附件目前還無法開啟。",
+		"ja": "MyGo のネイティブ UI で描かれた、ローカルファーストの Windows 用メールクライアント。WebView2 も埋め込みブラウザも使いません。メールアドレスとパスワードを入れるだけでサーバー設定を自動検出し、Gmail、QQ メール、163 などのプロバイダーと IMAP・SMTP で直接やり取りします。メールは SQLite にキャッシュされ、オフラインでも閲覧・検索できます。HTML メールはプレーンテキストで表示され、受信した添付ファイルはまだ開けません。",
+		"ko": "MyGo의 네이티브 UI로 그린 로컬 우선 Windows 메일 클라이언트로, WebView2도 내장 브라우저도 쓰지 않습니다. 메일 주소와 비밀번호만 입력하면 서버 설정을 자동으로 찾아 Gmail, QQ 메일, 163 등과 IMAP·SMTP로 직접 연결하고, 메일을 SQLite에 캐시해 오프라인에서도 읽고 검색할 수 있습니다. HTML 메일은 일반 텍스트로 표시되며 받은 첨부 파일은 아직 열 수 없습니다."
 	},
+	"icon": {
+		"file": "ae-mail.webp"
+	},
+	"screenshot": "ae-mail.webp",
 	"added": "2026-12-02T02:58:55Z"
 }

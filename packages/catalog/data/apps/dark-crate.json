@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dark-crate",
+	"name": "Dark Crate",
+	"author": "Mark III Labs",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://darkcrate.app",
+	"summary": {
+		"en": "DarkCrate drafts titles, descriptions and keywords from your clips, checks for common technical issues, and uploads to BlackBox. Review the metadata, then get back to shooting."
+	},
+	"description": {
+		"en": "DarkCrate drafts titles, descriptions and keywords from your clips, checks for common technical issues, and uploads to BlackBox. Review the metadata, then get back to shooting."
+	},
+	"added": "2026-12-04T08:56:19Z"
+}

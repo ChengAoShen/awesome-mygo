@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "duckcat",
+	"name": "duckcat",
+	"author": "mengdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/mengdu/duckcat",
+	"repo": "mengdu/duckcat",
+	"summary": {
+		"en": "一款快速、原生的桌面 SQL 客户端，适用于 DuckDB。"
+	},
+	"description": {
+		"en": "一款快速、原生的桌面 SQL 客户端，适用于 DuckDB。"
+	},
+	"added": "2026-12-05T09:46:23Z"
+}

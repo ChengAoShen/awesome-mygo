@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dipper",
+	"name": "Dipper",
+	"author": "steampixel007",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/steampixel007/Dipper",
+	"repo": "steampixel007/Dipper",
+	"summary": {
+		"en": "安静、克制的原生桌面追番工具——逛蜜柑新番、自动下新集、打开即续播，装好就能用。"
+	},
+	"description": {
+		"en": "安静、克制的原生桌面追番工具——逛蜜柑新番、自动下新集、打开即续播，装好就能用。"
+	},
+	"added": "2026-12-05T14:34:23Z"
+}

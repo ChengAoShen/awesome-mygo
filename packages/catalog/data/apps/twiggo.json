@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "twiggo",
+	"name": "Twiggo",
+	"author": "Uno5&",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://twiggo.tcommon.top/",
+	"summary": {
+		"en": "让所有的细枝末节，汇聚成生活本身。桌面端贴边悬浮抽屉与无限层级树状大纲结合，无需切换窗口，鼠标轻滑即出、移出即隐；本地优先，自由导出；结合Markdown，org-mode和双链。"
+	},
+	"description": {
+		"en": "让所有的细枝末节，汇聚成生活本身。桌面端贴边悬浮抽屉与无限层级树状大纲结合，无需切换窗口，鼠标轻滑即出、移出即隐；本地优先，自由导出；结合Markdown，org-mode和双链。"
+	},
+	"added": "2026-12-06T01:49:01Z"
+}

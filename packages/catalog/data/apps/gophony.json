@@ -1,0 +1,31 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "gophony",
+	"name": "Gophony",
+	"author": "ChengAoShen",
+	"kind": "native",
+	"platforms": ["win", "linux", "mac"],
+	"category": "MultimediaApplication",
+	"group": "media",
+	"url": "https://github.com/ChengAoShen/gophony",
+	"repo": "ChengAoShen/gophony",
+	"summary": {
+		"en": "A native YouTube Music desktop app with Material Design 3, synced lyrics and a 10-band equalizer.",
+		"zh-CN": "原生 YouTube Music 桌面客户端，Material Design 3 界面，支持同步歌词与十段均衡器。",
+		"zh-TW": "原生 YouTube Music 桌面用戶端，Material Design 3 介面，支援同步歌詞與十段等化器。",
+		"ja": "Material Design 3 のネイティブ YouTube Music デスクトップアプリ。同期歌詞と 10 バンド EQ に対応。",
+		"ko": "Material Design 3 기반의 네이티브 YouTube Music 데스크톱 앱. 싱크 가사와 10밴드 이퀄라이저를 지원합니다."
+	},
+	"description": {
+		"en": "A YouTube Music client for macOS, Windows and Linux whose whole interface is drawn with MyGo's native UI on the GPU, at up to 120 Hz, in a binary of about 20 MB. Audio plays through YouTube Music's own web player in a hidden web view, so your Google account, Premium audio quality, history and recommendations work as on the website. It has a full-window Now Playing view with synced lyrics, floating desktop lyrics, a mini player, a 10-band equalizer, song and music video switching, playlist management and a Discord status.",
+		"zh-CN": "面向 macOS、Windows 与 Linux 的 YouTube Music 客户端，整个界面用 MyGo 原生 UI 在 GPU 上绘制，最高 120 Hz，程序约 20 MB。音频由隐藏的 Web 视图中的 YouTube Music 官方网页播放器播放，因此 Google 账号、Premium 音质、播放历史与推荐都与网页版一致。提供全窗口“正在播放”与同步歌词、桌面悬浮歌词、迷你播放器、十段均衡器、歌曲与 MV 切换、歌单管理以及 Discord 状态。",
+		"zh-TW": "適用於 macOS、Windows 與 Linux 的 YouTube Music 用戶端，整個介面以 MyGo 原生 UI 在 GPU 上繪製，最高 120 Hz，程式約 20 MB。音訊由隱藏 Web 視圖中的 YouTube Music 官方網頁播放器播放，因此 Google 帳號、Premium 音質、播放紀錄與推薦都與網頁版一致。提供全視窗「正在播放」與同步歌詞、桌面浮動歌詞、迷你播放器、十段等化器、歌曲與 MV 切換、播放清單管理以及 Discord 狀態。",
+		"ja": "macOS・Windows・Linux 向けの YouTube Music クライアント。インターフェース全体を MyGo のネイティブ UI で GPU 上に描画し、最大 120 Hz、バイナリは約 20 MB です。音声は非表示の Web ビュー内で YouTube Music 公式の Web プレーヤーが再生するため、Google アカウント、Premium の音質、再生履歴、おすすめは Web 版と同じように使えます。同期歌詞付きの全画面 Now Playing、デスクトップ歌詞、ミニプレーヤー、10 バンドイコライザー、曲と MV の切り替え、プレイリスト管理、Discord ステータスに対応します。",
+		"ko": "macOS·Windows·Linux용 YouTube Music 클라이언트로, 인터페이스 전체를 MyGo의 네이티브 UI로 GPU에서 그리며 최대 120Hz, 실행 파일은 약 20MB입니다. 오디오는 숨겨진 웹 뷰 안의 YouTube Music 공식 웹 플레이어가 재생하므로 Google 계정, Premium 음질, 재생 기록과 추천이 웹과 똑같이 동작합니다. 싱크 가사가 있는 전체 창 Now Playing, 데스크톱 가사, 미니 플레이어, 10밴드 이퀄라이저, 곡과 뮤직비디오 전환, 재생목록 관리, Discord 상태를 지원합니다."
+	},
+	"icon": {
+		"file": "gophony.webp"
+	},
+	"screenshot": "gophony.webp",
+	"added": "2026-12-06T04:46:28Z"
+}

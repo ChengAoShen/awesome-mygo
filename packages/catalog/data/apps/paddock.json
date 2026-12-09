@@ -14,11 +14,11 @@
 	"url": "https://paddock.ing",
 	"repo": "ChengAoShen/Paddock",
 	"summary": {
-		"en": "One panel for teams of AI coding agents from every vendor, with a pooled subscription gateway and phone control.",
+		"en": "One panel for teams of AI coding agents, with a pooled subscription gateway and phone control.",
 		"zh-CN": "一个面板管理跨厂商的 AI 编程 Agent 团队，订阅合成额度池，手机随时接管。",
 		"zh-TW": "一個面板管理跨廠商的 AI 程式 Agent 團隊，訂閱合成額度池，手機隨時接管。",
-		"ja": "各社の AI コーディングエージェントを 1 つのパネルでチームとして管理。サブスクリプションを共有プールにまとめ、スマホからも操作できます。",
-		"ko": "여러 회사의 AI 코딩 에이전트를 하나의 패널에서 팀으로 관리하고, 구독을 하나의 한도 풀로 묶으며, 휴대폰으로도 제어합니다."
+		"ja": "各社の AI コーディングエージェントを 1 つのパネルでチーム管理。サブスクを共有プールにし、スマホでも操作。",
+		"ko": "여러 회사의 AI 코딩 에이전트를 한 패널에서 팀으로 관리하고, 구독을 하나의 풀로 묶어 휴대폰으로도 제어합니다."
 	},
 	"description": {
 		"en": "Run Claude Code, Codex, OpenCode, Kimi Code and more as one team: a graph, a timeline and a board of every agent, approvals in one queue, one-click workflows (lead and workers, best of N, review loops, pipelines, schedules) and conversations that split and merge back. Subscriptions and API keys go into one pool that switches accounts when one runs out. Computers join over SSH or a pairing code, and iOS and Android approve and follow along. Native MyGo UI; the site's live demo is its WebAssembly build.",
